@@ -49,8 +49,8 @@ The framework achieves an maximum accuracy of **98.13% test accuracy** on the MN
     git clone https://github.com/your_username/Neural-Network-from-scratch.git
 2. Install dependencies:
    ```bash
-   pip install numpy tensorflow matplotlib```
+   pip install numpy tensorflow matplotlib
 
 3. Run training and generate evaluation plots:
-    ```Bash
-    python train.py```
+    ```bash
+    python train.py
